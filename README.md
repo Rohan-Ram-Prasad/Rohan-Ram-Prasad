@@ -1,28 +1,28 @@
 # Rohan Ram Prasad
 
-**Computer Science & Engineering | Universal SkillTech University | Expected Graduation: 2028**
+**Computer Science & Engineering | Universal SkillTech University | Class of 2028**
 
 Third-year Computer Science student with internship experience in Voice AI, software testing and automation. Interested in software engineering, artificial intelligence and developing practical technology solutions.
 
 ---
 
-## 01. Professional Experience
+## Professional Experience
 
-### AI Engineering Intern | [TechLadder.ai (now Vaarti)](https://www.vaarti.ai/)
+### AI Engineering Intern | [TechLadder.ai (now Vaarti Labs)](https://www.vaarti.ai/)
 
 **June 2026 – September 2026**
 
-- Performed manual and automation testing of Voice AI products and conversational workflows.
-- Used Python and Pytest for automated testing workflows.
+- Performed manual and automated testing of Voice AI products and conversational workflows.
+- Used Python and Pytest for automation testing.
 - Conducted API testing and validation of AI-driven interactions.
-- Worked with Jenkins CI/CD pipelines, including build and testing checks.
-- Used MongoDB and AWS for data collection and supporting workflows.
+- Worked with Jenkins CI/CD pipelines and build and testing checks.
+- Used MongoDB and AWS for data collection and related workflows.
 - Worked on prompt creation and validation for conversational AI systems.
 - Collaborated with engineering and product teams.
 
 ---
 
-## 02. Leadership & Community
+## Leadership & Community
 
 ### Google Student Ambassador | 2026
 
@@ -31,7 +31,7 @@ Third-year Computer Science student with internship experience in Voice AI, soft
 
 ---
 
-## 03. Technical Experience & Tools
+## Technical Experience & Tools
 
 | Category | Technologies & Experience |
 |:--|:--|
@@ -43,7 +43,7 @@ Third-year Computer Science student with internship experience in Voice AI, soft
 
 ---
 
-## 04. Areas of Interest
+## Areas of Interest
 
 - Software Engineering & Backend Development
 - Artificial Intelligence & Machine Learning
@@ -53,7 +53,7 @@ Third-year Computer Science student with internship experience in Voice AI, soft
 
 ---
 
-## 05. Content & Community
+## Content & Community
 
 ### Rohan Develops
 
@@ -63,12 +63,12 @@ Creator of **Rohan Develops**, a technology-focused YouTube channel covering int
 
 ---
 
-## 06. Connect
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/rohan-ram-prasad/) · [GitHub](https://github.com/Rohan-Ram-Prasad) · [YouTube](https://www.youtube.com/@RohanDevelops) · [Instagram](https://www.instagram.com/rohan.develops/)
 
 ---
 
 <p align="center">
-  <sub>Rohan Ram Prasad · Mumbai, India</sub>
+  <sub>Rohan Ram Prasad · Mumbai, India · Class of 2028</sub>
 </p>
